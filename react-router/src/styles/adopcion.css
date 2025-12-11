@@ -1,0 +1,14 @@
+.imagenes {
+  display: flex;
+  overflow-x: auto;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+
+.primera img {
+  min-width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  box-shadow: 1px 2px 10px black;
+  
+}

@@ -1,0 +1,107 @@
+.contenedorr {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    justify-items: stretch;
+}
+
+
+.jockey-one-regularr {
+  font-family: "Jockey One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  padding: 0px;
+  display: flex;
+  margin-left: 0px;
+  justify-content: center;
+}
+
+.la_p {
+    color:rgb(151 146 146) ;
+}
+
+
+
+.formm {
+    box-shadow: 3px 23px 60px black;
+    width: 282px;
+    height: 300px;
+    display: grid;
+    justify-content: center;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: -67px;
+    
+    
+}
+
+
+.nombree {
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+}
+
+.emaill {
+    margin-top: 10px;
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+    
+}
+
+.telefono {
+    margin-top: 10px;
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+}
+
+.opinion {
+    margin-top: 10px;
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+}
+
+.cita {
+    margin-top: 15px;
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+    
+}
+
+
+.boton {
+    margin-top: 10px;
+    border-radius: 20px;
+     background-color: rgb(163 154 154);
+
+}
+
+
+.boton:hover {
+    box-shadow: 3px 23px 60px black;
+}
+
+
+.PPPPPP {
+    font-family: "Jockey One", sans-serif;
+    font-style: normal;
+}
+
+
+
+@media (max-width:320px) {
+    .jockey-one-regularr{
+        margin-bottom: 30px;
+        font-size: 42px;
+    }
+}
+
+@media (min-width:321px) {
+    .jockey-one-regularr{
+        margin-bottom: 30px;
+        font-size: 42px;
+    }
+}
+

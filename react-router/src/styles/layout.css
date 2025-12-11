@@ -1,0 +1,31 @@
+.grande {
+    
+    padding: 5px;
+    box-shadow: 1px 2px 10px black;
+    background-color: rgb(163 154 154);
+
+}
+
+.icono {
+    width: 80px;
+    margin-bottom: -18px;
+    height: 35px;
+}
+
+.grande nav ul {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    list-style: none;
+}
+
+
+
+
+.grande nav ul a {
+    text-decoration: none;
+    color: black;
+    font-family: "Jockey One", sans-serif;
+
+}
+
